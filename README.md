@@ -48,7 +48,7 @@ From the measured metrics, the following were calculated:
 
 ## Data Collection Method
 
-Test runs were executed with a [script](scripts/script.sh) served by a [web server](main.go) running on the caching server, 
+Test runs were executed with a [script](scripts/client-script.sh) served by a [web server](main.go) running on the caching server, 
 and data was sent to an HTTP API on the same server. Data was logged into a [.jsonl file](data/data.jsonl).  
 
 Collected fields:
