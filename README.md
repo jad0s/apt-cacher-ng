@@ -1,4 +1,4 @@
-k# Ubuntu Lab APT Cache Experiment
+# Ubuntu Lab APT Cache Experiment
 
 ## Motivation
 
